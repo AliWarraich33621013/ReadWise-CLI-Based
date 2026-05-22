@@ -1,0 +1,19 @@
+{
+  "name": "readwise-cli",
+  "version": "1.0.0",
+  "description": "A command-line tool to search and filter books using the Open Library API.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "search": "node src/index.js search"
+  },
+  "keywords": [
+    "cli",
+    "books",
+    "open-library",
+    "search"
+  ],
+  "author": "",
+  "license": "ISC"
+}
